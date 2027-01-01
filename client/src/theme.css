@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+@theme { --text-xs:12px; --text-xs--line-height:16px; --text-sm:14px; --text-sm--line-height:20px; --text-base:16px; --text-base--line-height:24px; --text-lg:18px; --text-lg--line-height:28px; --text-xl:20px; --text-xl--line-height:28px; --text-2xl:24px; --text-2xl--line-height:32px; --text-3xl:30px; --text-3xl--line-height:36px; --text-4xl:36px; --text-4xl--line-height:40px; }
+:root{color-scheme:dark;--bg:#0a0c0e;--surface:#14181d;--surface2:#1b2129;--text:#f2efe9;--dim:#9aa5b3;--border:#262e39;--accent:#2ee6a8;--on-accent:#04150e;--amber:#f5b544;--radius:14px;--space-surface:var(--surface);--space-surface-alt:var(--surface2);--space-muted:var(--dim);--space-border:var(--border);--space-accent:var(--accent)}
+body{font-family:Archivo,system-ui,sans-serif;background:var(--bg);color:var(--text)}
+.serif{font-family:Newsreader,Georgia,serif}
+@layer base{button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}}
+.no-scrollbar::-webkit-scrollbar{display:none}.no-scrollbar{scrollbar-width:none}
+mark{background:rgba(245,181,68,.35);color:inherit;border-radius:3px;padding:0 2px}

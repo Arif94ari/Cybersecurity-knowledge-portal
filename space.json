@@ -1,0 +1,8 @@
+{
+  "description": "A cybersecurity learning library app with curated books, official references, learning paths, reader, shelf, progress, highlights and notes, tailored to a Data and AI Security Architect path.",
+  "entry": "client/dist/index.html",
+  "name": "Cyber Library",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "cyber-library"
+}
